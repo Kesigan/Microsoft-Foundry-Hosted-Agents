@@ -1,0 +1,7 @@
+{
+  "projectId": "516609be-c18d-4589-8950-85a4f7aa94a3",
+  "hostedAgentDeployOptions": {
+    "deploymentMethod": "container"
+  },
+  "containerRegistry": "0788ccbhostedagentproject8b2aacr.azurecr.io"
+}
