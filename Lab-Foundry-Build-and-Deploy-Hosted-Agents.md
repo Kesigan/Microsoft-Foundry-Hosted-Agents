@@ -121,10 +121,11 @@ The lab repository already contains the scaffold in
 Its configuration is documented in [Single-Agent/README.md](./Single-Agent/README.md).
 
 ### 3.2 Configure Environment Variables
-1. Navigate to [`.env`](./Single-Agent/src/agent-framework-agent-basic-responses/.env) in the sample project
-2. Verify that the following variables are set correctly:
+1. In `Single-Agent/src/agent-framework-agent-basic-responses`, create a local `.env` file
+2. Set the following variables:
    - Project endpoint (must match the endpoint from Step 1.5)
    - Model deployment name (must match your model deployment)
+3. Do not add or commit `.env`; it is intentionally ignored by Git
 
 ### 3.3 Configure Azure Deployment Settings
 1. Open [`azure.yaml`](./Single-Agent/azure.yaml)
@@ -275,11 +276,12 @@ The lab repository already contains the workflow implementation in
 Its configuration is documented in [Multiagent/README.md](./Multiagent/README.md).
 
 ### 5.2 Configure Environment
-1. Navigate to [`.env`](./Multiagent/src/agent-framework-workflows-responses/.env) under the src folder
-2. Verify that the project endpoint and model deployment variables are correctly set
+1. In `Multiagent/src/agent-framework-workflows-responses`, create a local `.env` file
+2. Set the project endpoint and model deployment variables
+3. Do not add or commit `.env`; it is intentionally ignored by Git
 
-3. Open [`azure.yaml`](./Multiagent/azure.yaml)
-4. Verify that the correct model deployment is set
+4. Open [`azure.yaml`](./Multiagent/azure.yaml)
+5. Verify that the correct model deployment is set
 
 ### 5.3 Implement Resume Analyzer Logic
 1. Open [`main.py`](./Multiagent/src/agent-framework-workflows-responses/main.py)
